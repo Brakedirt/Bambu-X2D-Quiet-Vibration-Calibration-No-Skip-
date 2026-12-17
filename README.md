@@ -70,7 +70,7 @@ M400
 
 ## Easy Installation (Recommended)
 
-1. 1. Download [Bambu Lab X2D 0.4 nozzle - Quiet Vibration Calibration.json](./Bambu%20Lab%20X2D%200.4%20nozzle%20-%20Quiet%20Vibration%20Calibration.json).
+1. Download [Bambu Lab X2D 0.4 nozzle - Quiet Vibration Calibration.json](./Bambu%20Lab%20X2D%200.4%20nozzle%20-%20Quiet%20Vibration%20Calibration.json).
 2. Open Bambu Studio 2.9.2.65.
 3. Go to File → Import → Import Configs…
 4. Select the downloaded JSON file.
