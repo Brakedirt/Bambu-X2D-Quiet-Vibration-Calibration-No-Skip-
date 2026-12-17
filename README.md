@@ -83,6 +83,18 @@ M400
 
 Keep the original Bambu Studio printer preset unchanged so you can easily restore the default behavior.
 
+### Easy Installation (Recommended)
+
+1. Download `Bambu Lab X2D 0.4 nozzle - Quiet Vibration Calibration.json`.
+2. Open Bambu Studio 2.9.2.65.
+3. Go to File → Import → Import Configs…
+4. Select the downloaded JSON file.
+5. Select the imported printer preset:
+   `Bambu Lab X2D 0.4 nozzle - Quiet Vibration Calibration`
+6. Slice your model and start printing.
+
+The original printer profile remains unchanged.
+
 ## 🧪 Tested Configuration
 
 | Component | Configuration |
